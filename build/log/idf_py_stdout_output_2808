@@ -1,0 +1,57 @@
+Command: C:\Espressif\tools\python\v6.0\venv\Scripts\python.exe C:\esp\v6.0\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 C:\esp_projects\stiffness_tester\build\hello_world.elf C:\esp_projects\stiffness_tester\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\tools\python\v6.0\venv\Scripts\python.exe' 'C:\esp\v6.0\esp-idf\tools\idf.py' '-p' 'COM4'
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x23 (DOWNLOAD(USB/UART0))
+Saved PC:0x40041a79
+waiting for download
+[0;32mI (522) phy_init: phy_version 711,97bcf0a2,Aug 25 2025,19:04:10[0m
+[0;33mW (522) phy_init: failed to load RF calibration data (0xffffffff), falling back to full calibration[0m
+[0;32mI (552) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(2)[0m
+[0;32mI (582) wifi:mode : sta (e8:06:90:95:90:60)[0m
+[0;32mI (582) wifi:enable tsf[0m
+[0;32mI (1432) wifi:new:<7,1>, old:<1,0>, ap:<255,255>, sta:<7,1>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (1432) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (1442) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (1452) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (1492) wifi:connected with MuzzerTP, aid = 3, channel 7, 40U, bssid = de:07:b6:61:d3:dd[0m
+[0;32mI (1492) wifi:security: WPA2-PSK, phy: bgn, rssi: -75[0m
+[0;32mI (1502) wifi:pm start, type: 1[0m
+
+[0;32mI (1502) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (1502) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (1512) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (2782) wifi:<ba-add>idx:0 (ifx:0, de:07:b6:61:d3:dd), tid:6, ssn:3, winSize:64[0m
+[0;32mI (3582) STIFFNESS: Web server started[0m
+[0;32mI (3582) main_task: Returned from app_main()[0m
+[0;32mI (3782) esp_netif_handlers: sta ip: 192.168.68.113, mask: 255.255.255.0, gw: 192.168.68.1[0m
+[0;32mI (3782) STIFFNESS: Connected! IP: 192.168.68.113[0m
+[0;32mI (3782) STIFFNESS: Open http://192.168.68.113 in your browser[0m
+[0;32mI (4132) STIFFNESS: Taring sensors...[0m
+[0;32mI (4252) STIFFNESS: HX711 tare: -50307[0m
+[0;32mI (5752) STIFFNESS: Distance tare: 0.000 mm[0m
+[0;32mI (34002) wifi:<ba-add>idx:1 (ifx:0, de:07:b6:61:d3:dd), tid:0, ssn:2, winSize:64[0m
+[0;33mW (35802) httpd_uri: httpd_uri: URI '/favicon.ico' not found[0m
+[0;33mW (35812) httpd_txrx: httpd_resp_send_err: 404 Not Found - Nothing matches the given URI[0m
+[0;32mI (241) esp_image: segment 5: paddr=000d9348 vaddr=50000000 sizeI (812) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (1172) wifi:<ba-add>idx:0 (ifx:0, de:07:b6:61:d3:dd), tid:6, ssn:2, winSize:64[0m
+[0;32mI (1772) wifi:<ba-add>idx:1 (ifx:0, de:07:b6:61:d3:dd), tid:0, ssn:0, winSize:64[0m
+[0;32mI (1772) wifi:[ADDBA]RX DELBA, reason:38, delete tid:0, initiator:1(originator)[0m
+[0;32mI (1772) wifi:<ba-del>idx:1, tid:0[0m
+[0;32mI (2212) esp_netif_handlers: sta ip: 192.168.68.113, mask: 255.255.255.0, gw: 192.168.68.1[0m
+[0;32mI (2212) STIFFNESS: Connected! IP: 192.168.68.113[0m
+[0;32mI (2212) STIFFNESS: Open http://192.168.68.113 in your browser[0m
+[0;32mI (3552) STIFFNESS: Web server started[0m
+[0;32mI (3552) main_task: Returned from app_main()[0m
+[0;32mI (4102) STIFFNESS: Taring sensors...[0m
+[0;32mI (4222) STIFFNESS: HX711 tare: -49955[0m
+[0;32mI (5722) STIFFNESS: Distance tare: 0.000 mm[0m
+[0;32mI (647592) wifi:<ba-add>idx:1 (ifx:0, de:07:b6:61:d3:dd), tid:0, ssn:2, winSize:64[0m
+[0;32mI (1747) esp_netif_handlers: sta ip: 192.168.68.113, mask: 255.255.255.0, gw: 192.168.68.1[0m
+[0;32mI (1747) STIFFNESS: Connected! IP: 192.168.68.113[0m
+[0;32mI (1747) STIFFNESS: Open http://192.168.68.113 in your browser[0m
+[0;32mI (3557) STIFFNESS: Web server started[0m
+[0;32mI (3557) main_task: Returned from app_main()[0m
+[0;32mI (4107) STIFFNESS: Taring sensors...[0m
+[0;32mI (4227) STIFFNESS: HX711 tare: -49836[0m
+[0;32mI (4427) STIFFNESS: Distance tare: 25.352 mm[0m
+[0;32mI (57567) wifi:<ba-add>idx:1 (ifx:0, de:07:b6:61:d3:dd), tid:0, ssn:4, winSize:64[0m
